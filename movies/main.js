@@ -47,9 +47,9 @@ async function findEpisodes(imdb) {
   const elEpisode = document.getElementById('episode')
   const season = elSeason.value
   const episode = elEpisode.value
-  window.open(`https://vidsrc.to/embed/tv?imdb=${imdb}&season=${season}&episode=${episode}`, '_blank')
+  window.open(`https://vidsrc.to/embed/tv/${imdb}/${season}/${episode}`, '_blank')
 }
 
 async function gotoMovie(imdb) {
-  window.open(`https://vidsrc.to/embed/movie?imdb=${imdb}`, '_blank')
+  window.open(`https://vidsrc.to/embed/movie/${imdb}`, '_blank')
 }
